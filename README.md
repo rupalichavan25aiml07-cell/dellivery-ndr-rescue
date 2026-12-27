@@ -64,7 +64,7 @@ Getting Started
 
 1. Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/dellivery-ndr-rescue.git
+git clone https://github.com/rupalichavan25aiml07-cell/dellivery-ndr-rescue
 
 2. Open the project folder
 
